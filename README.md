@@ -143,6 +143,7 @@ Token accounting, spend tracking and budget enforcement.
 - [**tokencost**](https://github.com/AgentOps-AI/tokencost) - Token counting and price estimates for hundreds of models. `Python`
 - [**litellm**](https://github.com/BerriAI/litellm) - Also tracks spend per key, user and team with budget limits. See [LLM Clients](#llm-clients--sdks). `Python`
 - [**langfuse**](https://github.com/langfuse/langfuse) - Also attributes cost per trace, user and experiment. See [Observability](#observability--tracing). `TypeScript`
+- [**llmcost-prices**](https://github.com/llmcost/llmcost-prices) - Open dataset of official LLM API prices as JSON and CSV, with a source link and check date for each model; usable for cost estimates and budgets. `JSON`
 
 ---
 
